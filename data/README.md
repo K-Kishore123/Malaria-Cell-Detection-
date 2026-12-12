@@ -1,0 +1,1 @@
+Place the NIH malaria cell image dataset here, with one subfolder per class: `cell_images/Parasitized/` and `cell_images/Uninfected/`. Dataset files are intentionally excluded from Git. Obtain data from the official NIH/NLM source and follow its terms.
